@@ -1,5 +1,11 @@
 # Game Backlog API — esercizio MVC in memoria
 
+## English overview
+
+A Spring Boot REST API for keeping a video game backlog in memory. It demonstrates request validation, partial updates, and application rules for completion status and ratings.
+
+[API operations](#api-presente) · [Local setup](#avvio)
+
 API didattica per un elenco di videogiochi: titolo, piattaforma, stato, voto e data di uscita. Allena DTO, validazione, aggiornamenti parziali, regole applicative e risposte HTTP.
 
 ## Stato e ruolo
